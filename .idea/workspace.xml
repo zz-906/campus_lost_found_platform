@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="da8683b6-15ed-45b2-9b3c-a2a640e2fa1f" name="更改" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="GitSEFilterConfiguration">
+    <file-type-list>
+      <filtered-out-file-type name="LOCAL_BRANCH" />
+      <filtered-out-file-type name="REMOTE_BRANCH" />
+      <filtered-out-file-type name="TAG" />
+      <filtered-out-file-type name="COMMIT_BY_MESSAGE" />
+    </file-type-list>
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/../Download/WeChatDownLoad/WeChat Files/wxid_oma95e5v2dw822/FileStorage/File/2025-07/UserController(1).java" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/../Download/WeChatDownLoad/WeChat Files/wxid_oma95e5v2dw822/FileStorage/File/2025-07/SecurityConfig(2).java" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/../Download/WeChatDownLoad/WeChat Files/wxid_oma95e5v2dw822/FileStorage/File/2025-07/JwtAuthenticationFilter.java" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/src/main/java/com/campuslostfoundplatform/controller/UserController.java" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="showPreview" value="true" />
+  </component>
+  <component name="ProjectId" id="2zDekc2szjb2noVbbGCXI9WP9gM" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="DatabaseDriversLRU" value="mysql" />
+    <property name="RequestMappingsPanelOrder0" value="0" />
+    <property name="RequestMappingsPanelOrder1" value="1" />
+    <property name="RequestMappingsPanelWidth0" value="75" />
+    <property name="RequestMappingsPanelWidth1" value="75" />
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="aspect.path.notification.shown" value="true" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/../CampusLostAndFoundPlatform02" />
+    <property name="node.js.detected.package.eslint" value="true" />
+    <property name="node.js.detected.package.tslint" value="true" />
+    <property name="node.js.selected.package.eslint" value="(autodetect)" />
+    <property name="node.js.selected.package.tslint" value="(autodetect)" />
+    <property name="project.structure.last.edited" value="项目" />
+    <property name="project.structure.proportion" value="0.0" />
+    <property name="project.structure.side.proportion" value="0.0" />
+    <property name="settings.editor.selected.configurable" value="preferences.lookFeel" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\校园失物招领平台\campus-lost-found-platform\src\main\java\com\campuslostfoundplatform\security" />
+      <recent name="D:\校园失物招领平台\campus-lost-found-platform\src\main\resources\static\login" />
+      <recent name="D:\校园失物招领平台\campus-lost-found-platform\src\main\resources\static" />
+      <recent name="D:\校园失物招领平台\campus-lost-found-platform" />
+    </key>
+  </component>
+  <component name="RunManager" selected="应用程序.CampusLostFoundPlatformApplication">
+    <configuration name="CampusLostFoundPlatformApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.campuslostfoundplatform.CampusLostFoundPlatformApplication" />
+      <module name="campus_lost_found_platform" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.campuslostfoundplatform.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="ArquillianJUnit" factoryName="" nameIsGenerated="true">
+      <option name="arquillianRunConfiguration">
+        <value>
+          <option name="containerStateName" value="" />
+        </value>
+      </option>
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CampusLostFoundPlatformApplication (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="campus_lost_found_platform" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.campuslostfoundplatform.CampusLostFoundPlatformApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CampusLostFoundPlatformApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="campus-lost-found-platform" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.campuslostfoundplatform.CampusLostFoundPlatformApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="应用程序.CampusLostFoundPlatformApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.26927.53" />
+        <option value="bundled-js-predefined-d6986cc7102b-09060db00ec0-JavaScript-IU-251.26927.53" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="da8683b6-15ed-45b2-9b3c-a2a640e2fa1f" name="更改" comment="" />
+      <created>1751270231566</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1751270231566</updated>
+      <workItem from="1751270232659" duration="653000" />
+      <workItem from="1751272007174" duration="1085000" />
+      <workItem from="1751274313428" duration="888000" />
+      <workItem from="1751275211863" duration="182000" />
+      <workItem from="1751275400269" duration="86000" />
+      <workItem from="1751275491798" duration="2322000" />
+      <workItem from="1751278004585" duration="120000" />
+      <workItem from="1751278131440" duration="1312000" />
+      <workItem from="1751280558376" duration="99000" />
+      <workItem from="1751282110953" duration="9348000" />
+      <workItem from="1751291815459" duration="10224000" />
+      <workItem from="1751337214516" duration="3612000" />
+      <workItem from="1751341758719" duration="2608000" />
+      <workItem from="1751353748259" duration="1169000" />
+      <workItem from="1751354933363" duration="810000" />
+      <workItem from="1751355753273" duration="590000" />
+      <workItem from="1751359094742" duration="28371000" />
+      <workItem from="1751390611548" duration="1931000" />
+      <workItem from="1751392567379" duration="5690000" />
+      <workItem from="1751426856974" duration="25090000" />
+      <workItem from="1751513684609" duration="25538000" />
+      <workItem from="1751592698165" duration="3296000" />
+      <workItem from="1751797898874" duration="2641000" />
+      <workItem from="1754299185630" duration="947000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
